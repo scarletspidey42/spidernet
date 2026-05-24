@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("IMG_3108.JPG");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+
+/* Center the button area */
+.overlay {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Push buttons lower so they sit under your text */
+.buttons {
+  margin-top: 250px;
+}
+
+/* Button style */
+.main-btn {
+  display: block;
+  width: 220px;
+  margin: 15px auto;
+  padding: 16px;
+  text-align: center;
+  background: rgba(180, 0, 0, 0.9);
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 20px;
+  box-shadow: 0 0 10px black;
+}
+
+.main-btn:hover {
+  background: darkred;
+}
